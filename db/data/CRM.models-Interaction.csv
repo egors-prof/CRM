@@ -1,0 +1,8 @@
+ID,customer_ID,type,summary,criticality,order_ID
+int-01,cust-001,Website,Browsed gaming laptops,3,ord-101
+int-02,cust-001,Call,Asked about warranty,2,
+int-03,cust-002,Store,Walk-in purchase,3,ord-102
+int-04,cust-004,Meeting,Annual hardware review,1,ord-103
+int-05,cust-003,Email,Newsletter promo link,3,ord-104
+int-06,cust-005,Website,Abandoned cart,2,
+int-07,cust-004,Call,Delivery update request,2,

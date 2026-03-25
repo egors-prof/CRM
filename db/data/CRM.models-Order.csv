@@ -1,0 +1,5 @@
+ID,orderNumber,totalAmount,status,customer_ID
+ord-101,SO-0001,2299.00,Delivered,cust-001
+ord-102,SO-0002,25.00,Shipped,cust-002
+ord-103,SO-5501,3700.00,Shipped,cust-004
+ord-104,SO-5502,135.00,Delivered,cust-003

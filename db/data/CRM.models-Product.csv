@@ -1,0 +1,8 @@
+ID,title,price,stock,currency_code,category_ID
+prod-01,ASUS ROG Zephyrus,2200.00,15,USD,cat-101
+prod-02,MacBook Air M3,1299.00,40,USD,cat-101
+prod-10,Dell XPS 15,1850.00,22,USD,cat-101
+prod-03,MX Master 3S Mouse,99.00,150,USD,cat-102
+prod-20,Hue Smart Bulb,45.00,300,USD,cat-301
+prod-21,Smart Plug Mini,25.00,120,USD,cat-301
+prod-04,Cotton T-Shirt,25.00,500,USD,cat-200
