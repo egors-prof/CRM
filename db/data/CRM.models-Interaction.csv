@@ -1,8 +1,6 @@
-ID,customer_ID,type,summary,criticality,order_ID
-int-01,cust-001,Website,Browsed gaming laptops,3,ord-101
-int-02,cust-001,Call,Asked about warranty,2,
-int-03,cust-002,Store,Walk-in purchase,3,ord-102
-int-04,cust-004,Meeting,Annual hardware review,1,ord-103
-int-05,cust-003,Email,Newsletter promo link,3,ord-104
-int-06,cust-005,Website,Abandoned cart,2,
-int-07,cust-004,Call,Delivery update request,2,
+ID,customer_ID,date,type,summary,criticality,order_ID
+7db5657b-7798-4399-8bdc-579975f85955,cust-001,2024-03-20T10:00:00Z,Website,Browsed gaming laptops,3,ord-101
+9e83c821-2e21-4d33-912b-689e248b6c42,cust-001,2024-03-21T14:30:00Z,Call,Asked about warranty extension,2,
+4f2e9a31-b512-4c22-811c-99a341b82d31,cust-002,2024-03-22T09:15:00Z,Store,Walk-in purchase for accessories,3,ord-102
+b11a9c42-d112-4f33-a11c-88b122c83d41,cust-004,2024-03-23T16:00:00Z,Meeting,Annual enterprise hardware review,1,ord-103
+c22b0d53-e223-4e44-b22c-77c233d94e51,cust-003,2024-03-24T11:45:00Z,Email,Newsletter promo link click,3,ord-104

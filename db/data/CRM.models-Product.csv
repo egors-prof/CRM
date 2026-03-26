@@ -1,8 +1,8 @@
-ID,title,price,stock,currency_code,category_ID
-prod-01,ASUS ROG Zephyrus,2200.00,15,USD,cat-101
-prod-02,MacBook Air M3,1299.00,40,USD,cat-101
-prod-10,Dell XPS 15,1850.00,22,USD,cat-101
-prod-03,MX Master 3S Mouse,99.00,150,USD,cat-102
-prod-20,Hue Smart Bulb,45.00,300,USD,cat-301
-prod-21,Smart Plug Mini,25.00,120,USD,cat-301
-prod-04,Cotton T-Shirt,25.00,500,USD,cat-200
+ID,imageUrl,title,price,stock,currency_code,category_ID
+prod-01,https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQniWjl11vKEVkKDm2Ahay2cU9NP5MJTurSVFq0mwxPHg-e8knuv0P2bZKKscAi50F_8OD37S8JfF1wmGxCXDLPgng8unmn_Jf6r9eysw7LYPmmiFhmMT7T4Y4CHtrdwR5tqJtLcQ&usqp=CAc,ASUS ROG Zephyrus,2200.00,15,USD,cat-101
+prod-02,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcV-O4L41bDnWCnCla_F5LKNTZszogLcWgHA&s,MacBook Air M3,1299.00,40,USD,cat-101
+prod-10,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLaR9BEjDtDAkUcstc6jP_44PWdcK-2yPnuA&s,Dell XPS 15,1850.00,22,USD,cat-101
+prod-03,https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTOd1cQrDhbXC3E8yT1SuU2Cso04oTwfGXsDiHo_DsTSnC_39GUoIWBrqGDRB6EHDsTUR8SI_3eQs06Cwd2Uki30V3KkO-4rdyUY22lebpRbElRk2mdGebv4w,MX Master 3S Mouse,99.00,150,USD,cat-102
+prod-20,https://data.sanitino.eu/PRODUCT-524552/6704a23a5376d87b206caa7c?v=19697c7f,Hue Smart Bulb,45.00,300,USD,cat-301
+prod-21,https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRx-XYrnjNYmTiPr3HHrcB_htE0O3A0yHw7vTenysunVY3TsOk2X_OqL2JhZ8eLngJGPxFCNdt4uMWpGnhrdKF6dTeoWoRoAAmJN3Uc_KyWbEcQKhKTigDjtw,Smart Plug Mini,25.00,120,USD,cat-301
+prod-04,https://img.sonofatailor.com/images/customizer/product/White_O_Crew_Regular_NoPocket.jpg,Cotton T-Shirt,25.00,500,USD,cat-200

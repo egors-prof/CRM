@@ -1,10 +1,11 @@
 namespace CRM.models;
 using {managed,cuid,Currency} from '@sap/cds/common';
 //Master Data
-entity Customer:cuid,managed{
+entity Customer:managed{
+    key ID : String(10);
     firstName :String(20);
     lastName :String(20);
-    email :String (20); // need validation
+    email : String(255) @assert.format: 'email';
     totalSpend:Decimal(15,2);
     customerStatus : String enum{
         Standard;
@@ -18,16 +19,21 @@ entity Customer:cuid,managed{
 
 }
 
-entity Product:cuid,managed{
+entity Product : managed {
+    key ID : String(20);
+    imageUrl :String(200);
     title: String(20);
     category :Association to Category;
     price: Decimal(10,2);
     stock: Integer;
     currency : Currency;
+    
+    
 }
 
 
-entity Category :cuid,managed{
+entity Category : managed {
+    key ID : String(20);
     name : String(20);
     description : String(100);
     parent : Association to Category;
@@ -37,7 +43,8 @@ entity Category :cuid,managed{
 }
 
 //Transactional Data
-entity Order:cuid,managed{
+entity Order : managed {
+    key ID : String(10);
     orderNumber : String(10);
     totalAmount: Decimal(10,2);
     status:String enum {
@@ -52,7 +59,8 @@ entity Order:cuid,managed{
 }
 
 
-entity OrderItems :cuid, managed{
+entity OrderItems : managed {
+    key ID : String(20);
     parent : Association to one Order;
     product :Association to  one Product not null;
     quantity :Integer;
@@ -80,7 +88,8 @@ entity Interaction :cuid,managed{
 
 
 
-entity Feedback : cuid,managed {
+entity Feedback : managed {
+    key ID : String(10);
     interaction :Association to one Interaction;
     customer: Association to one Customer;
     @assert.range: [1,5]
