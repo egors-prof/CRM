@@ -1,0 +1,33 @@
+{
+  "name": "CRM",
+  "version": "1.0.0",
+  "dependencies": {
+    "@sap/cds": "^9",
+    "@sap/cds-dk": "^9.8.2"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^2",
+    "cds-plugin-ui5": "^0.13.0"
+  },
+  "scripts": {
+    "start": "cds-serve",
+    "watch-customers": "cds watch --open crm.cm.customers/index.html?sap-ui-xx-viewCache=false --livereload false",
+    "watch-interactions": "cds watch --open interactions/index.html?sap-ui-xx-viewCache=false --livereload false",
+    "watch-orders": "cds watch --open crm.om.orders/index.html?sap-ui-xx-viewCache=false --livereload false",
+    "watch-products": "cds watch --open products/index.html?sap-ui-xx-viewCache=false --livereload false",
+    "watch-orderitems": "cds watch --open orderitems/index.html?sap-ui-xx-viewCache=false --livereload false",
+    "watch-categories": "cds watch --open categories/index.html?sap-ui-xx-viewCache=false --livereload false"
+  },
+  "private": true,
+  "workspaces": [
+    "app/*"
+  ],
+  "sapux": [
+    "app/customers",
+    "app/interactions",
+    "app/orders",
+    "app/products",
+    "app/orderitems",
+    "app/categories"
+  ]
+}

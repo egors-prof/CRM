@@ -1,0 +1,5 @@
+ID,interaction_ID,customer_ID,rating,comment
+fb-01,int-01,cust-001,5,Super fast checkout!
+fb-02,int-03,cust-002,4,Helpful staff in store.
+fb-03,int-04,cust-004,5,Excellent corporate pricing.
+fb-04,int-07,cust-004,2,Waited 15 minutes on hold.

@@ -1,0 +1,7 @@
+ID,name,description,parent_ID
+cat-100,Electronics,Devices and Gadgets,
+cat-101,Laptops,Portable computing,cat-100
+cat-102,Accessories,Peripherals and more,cat-100
+cat-200,Clothing,Apparel and Fashion,
+cat-300,Smart Home,IoT and Automation,cat-100
+cat-301,Lighting,Smart Bulbs & Strips,cat-300

@@ -1,0 +1,6 @@
+ID,firstName,lastName,email,customerStatus,totalSpend
+cust-001,Alice,Smith,alice@email.com,Gold,2299.00
+cust-002,Bob,Jones,bob@email.com,Standard,25.00
+cust-003,James,Miller,james@test.com,Silver,450.00
+cust-004,Sarah,Connor,sarah@sky.net,Gold,5600.00
+cust-005,Leo,Wong,leo@dev.io,Standard,0.00

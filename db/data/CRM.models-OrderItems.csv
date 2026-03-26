@@ -1,0 +1,6 @@
+ID,parent_ID,product_ID,quantity,priceAtOrder
+item-1,ord-101,prod-01,1,2200.00
+item-2,ord-101,prod-03,1,99.00
+item-3,ord-102,prod-04,1,25.00
+item-4,ord-103,prod-10,2,1850.00
+item-5,ord-104,prod-20,3,45.00
